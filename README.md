@@ -1,8 +1,8 @@
 # The World Today — 27 November 2026
 
-[![Bounty](https://make.fun/badge/bounty/news-image-20261127)](https://make.fun/bounty/news-image-20261127)
-[![Rank](https://make.fun/badge/rank/mhmmdnofal353-blip/news-image-20261127)](https://make.fun/bounty/news-image-20261127)
-[![Reward](https://make.fun/badge/reward/mhmmdnofal353-blip/news-image-20261127)](https://make.fun/bounty/news-image-20261127)
+[![Bounty](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![Rank](https://make.fun/badge/news-image-20261127/mhmmdnofal353-blip/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard)
+[![Reward](https://make.fun/badge/news-image-20261127/mhmmdnofal353-blip/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 A one-picture newspaper front page for Friday, 27 November 2026, drawn entirely with code. The bounty page is https://make.fun/bounty/news-image-20261127.
 
